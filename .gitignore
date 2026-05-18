@@ -1,0 +1,16 @@
+.env
+.env.local
+.DS_Store
+.venv/
+.build/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+gitdir/
+Link2TXT.app/Contents/Resources/python/
+文案提取.app/Contents/Resources/python/
